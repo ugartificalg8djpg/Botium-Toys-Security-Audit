@@ -1,8 +1,8 @@
 <div align="center">
 
-# Botium Toys: Internal Security Audit
+# Botium Toys: IT Audit
 
-**An internal IT audit of a small retail business, assessed against PCI DSS, GDPR and SOC 1/2, completed as part of the Google Cybersecurity Professional Certificate**
+**Checking user access, devices and data handling at a small retail business against PCI DSS, GDPR and SOC 1/2, completed as part of the Google Cybersecurity Professional Certificate**
 
 ![Audit](https://img.shields.io/badge/Audit-Internal_IT-1F3A5F?style=for-the-badge&logo=checkmarx&logoColor=white)
 ![PCI DSS](https://img.shields.io/badge/PCI_DSS-Payments-E34F26?style=for-the-badge&logo=visa&logoColor=white)
@@ -54,6 +54,12 @@ Botium Toys is a small fictional U.S. toy business with a single physical site t
 | **HIGH** | Technical | Deploy an IDS and encrypt sensitive data |
 | **HIGH** | Administrative | Implement least privilege and a robust password policy |
 | **MEDIUM** | Administrative | Establish an incident response plan |
+
+---
+
+## How This Relates to IT Support
+
+Support teams look after the basics this audit checks: who can access what, password rules, antivirus, equipment lists and how customer data is stored. It also shows I can put fixes in priority order and explain them plainly.
 
 ---
 
